@@ -84,8 +84,8 @@ You need Python 3.11+. We tested on macOS (Python 3.11 and 3.14) and Windows 11
 macOS / Linux:
 
 ```bash
-git clone <this repo's URL>
-cd incident-detective
+git clone https://github.com/dipendrak/560-Final.git
+cd 560-Final
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
@@ -94,8 +94,8 @@ pip install -r requirements.txt
 Windows (PowerShell):
 
 ```powershell
-git clone <this repo's URL>
-cd incident-detective
+git clone https://github.com/dipendrak/560-Final.git
+cd 560-Final
 python -m venv .venv
 .venv\Scripts\Activate.ps1
 pip install -r requirements.txt
